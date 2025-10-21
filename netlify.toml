@@ -1,0 +1,12 @@
+[build]
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/booking"
+  to = "/booking.html"
+  status = 301
+
+[[redirects]]
+  from = "/pay"
+  to = "/pay.html"
+  status = 301
